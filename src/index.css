@@ -154,3 +154,10 @@
     font-family: 'Playfair Display', serif;
   }
 }
+
+/* ---- Träffytor: minst 44x44 px (små fingrar, Apple HIG) ---- */
+button,
+[role="button"] {
+  min-height: 44px;
+  min-width: 44px;
+}
