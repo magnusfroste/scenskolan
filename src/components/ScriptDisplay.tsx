@@ -116,7 +116,7 @@ const ScriptDisplay = ({
   return (
     <div className="w-full mx-auto bg-card rounded-lg shadow-sm animate-fade-in border border-border">
       {/* Header */}
-      <div className="sticky top-0 z-10 flex flex-col md:flex-row items-start md:items-center gap-2 p-2 md:p-3 bg-card border-b border-border rounded-t-lg">
+      <div className="relative md:sticky md:top-0 z-10 flex flex-col md:flex-row items-start md:items-center gap-2 p-2 md:p-3 bg-card border-b border-border rounded-t-lg">
         <span className="text-sm md:text-base font-display font-medium text-foreground w-full md:w-auto">{sceneName}</span>
         <div className="flex items-center justify-between w-full md:w-auto gap-2">
           {/* Practice mode buttons */}

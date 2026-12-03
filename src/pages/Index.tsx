@@ -1,6 +1,6 @@
 // VIEW LAYER: Main page component
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import ScriptDisplay from '@/components/ScriptDisplay';
 import { ScriptValidationDialog } from '@/components/ScriptValidationDialog';
 import { ScriptConverterDialog } from '@/components/ScriptConverterDialog';
@@ -53,6 +53,11 @@ const Index = () => {
   } = useScript();
 
   const [copied, setCopied] = useState(false);
+
+  // A script opens at its top, not where the list of scripts was scrolled to
+  useEffect(() => {
+    if (hasScript) window.scrollTo(0, 0);
+  }, [hasScript]);
 
   const handleShare = async () => {
     const url = getShareUrl();
@@ -383,7 +388,8 @@ Pippi: Vi går på cirkus!`}
 
   // Script practice view
   return (
-    <SidebarProvider>
+    // the sidebar is as wide as it is drawn (12rem), so the script is not pushed off the screen
+    <SidebarProvider style={{ '--sidebar-width': '12rem' } as React.CSSProperties}>
       <AppSidebar
         scenes={scenes}
         currentScene={currentScene}
@@ -391,8 +397,9 @@ Pippi: Vi går på cirkus!`}
         onGoBack={handleGoBack}
         onConvert={() => setConverterDialogOpen(true)}
       />
-      <div className="min-h-screen flex flex-col w-full">
-        <header className="sticky top-0 z-10 flex items-center justify-between h-14 px-4 border-b border-border bg-card">
+      <div className="min-h-screen flex flex-col w-full min-w-0">
+        {/* Skolappar's Kotten home button sits in the top-left corner (80 × 80 px): on a phone the header starts right of it */}
+        <header className="sticky top-0 z-10 flex items-center justify-between h-14 pr-4 pl-[84px] md:pl-4 border-b border-border bg-card">
           <div className="flex items-center">
             <SidebarTrigger className="mr-4" />
             <h1 className="text-lg font-display font-semibold text-foreground">

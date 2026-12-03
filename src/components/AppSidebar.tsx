@@ -25,8 +25,9 @@ interface AppSidebarProps {
 
 export function AppSidebar({ scenes, currentScene, onSceneChange, onGoBack, onConvert }: AppSidebarProps) {
   return (
-    <Sidebar className="!w-48 border-r border-border">
-      <SidebarHeader className="border-b border-border">
+    <Sidebar className="border-r border-border">
+      {/* Skolappar's Kotten home button sits in the top-left corner: Tillbaka starts below its 80 × 80 px */}
+      <SidebarHeader className="border-b border-border pt-20">
         <SidebarMenuButton
           onClick={onGoBack}
           className="w-full flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground hover:bg-accent"
