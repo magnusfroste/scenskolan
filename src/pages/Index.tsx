@@ -356,6 +356,14 @@ Pippi: Vi går på cirkus!`}
                 Öppen källkod på GitHub
               </a>
             </p>
+            <p>
+              <a
+                href="https://www.skolappar.org/app/scenskolan"
+                className="text-muted-foreground hover:text-primary transition-colors"
+              >
+                Mer om appen på Skolappar
+              </a>
+            </p>
             <div className="text-center leading-relaxed opacity-70">
               <p className="m-0">Röst: OmniVoice (k2-fsa, CC BY-NC) · lokal och privat AI på autoversio.ai</p>
               <details className="mt-0.5">
