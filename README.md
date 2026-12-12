@@ -1,14 +1,20 @@
-# Scenskolan 🏫
+# Scenskolan
 
-Scenskolan är en kompis för unga skådespelare som ska lära sig sina repliker. Ladda upp
-eller klistra in ett manus, välj din roll och öva med bara dina repliker, med stickorden
-före dem eller med hela manuset.
-
-**Spela:** https://scenskolan.skolappar.org · En del av [Skolappar](https://www.skolappar.org) – pedagogiska appar av föräldrar · öppen källkod (MIT)
+Digitalt replikverktyg för framtida skådespelare: ladda upp manuset, välj karaktär och träna replikerna i tur och ordning.
 
 ![Scenskolan](public/kort.png)
 
-Körs fristående.
+**Spela:** https://scenskolan.skolappar.org · **På Skolappar:** [skolappar.org/app/scenskolan](https://www.skolappar.org/app/scenskolan) · öppen källkod (MIT)
+
+## Läroplanen
+
+Scenskolan följer Lgr22 och tränar det här centrala innehållet:
+
+- **Svenska, åk 7–9 – Tala, lyssna och samtala:** Muntliga presentationer och muntligt berättande för olika mottagare. Anpassning av språk, innehåll och disposition till syfte, mottagare och sammanhang. Talmanus och olika verktyg för att planera och genomföra muntliga presentationer, såväl med som utan digital teknik. (SV.7-9.2.3)
+
+## Om Skolappar
+
+Scenskolan är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Scenskolan körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Vad du kan göra
 
@@ -72,35 +78,12 @@ src/
 vite.config.ts                  Vite och PWA-inställningar
 ```
 
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
 ## Licens
 
-MIT – se [LICENSE](LICENSE).
-
-## Play it
-
-**https://scenskolan.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/847f8be6-920c-4d15-a95f-c893b7f184ef
-
-> Digitalt replikverktyg för framtida skådespelare: ladda upp manuset, välj karaktär och träna replikerna i tur och ordning.
-
-## About Skolappar
-
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
